@@ -27,27 +27,20 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/johayer-irtiza-161112252/" title="LinkedIn">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="48" height="48" alt="LinkedIn"/>
-    <br/><sub>LinkedIn</sub>
+  <a href="https://github.com/SIam-irtiza">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-
-  <a href="https://www.facebook.com/bhuyianirtiza.siam" title="Facebook">
-    <img src="https://cdn.simpleicons.org/facebook/0866FF" width="48" height="48" alt="Facebook"/>
-    <br/><sub>Facebook</sub>
+  <a href="https://www.linkedin.com/in/johayer-irtiza-161112252/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-
-  <a href="https://codeforces.com/profile/Irtiza_14" title="Codeforces">
-    <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="48" height="48" alt="Codeforces"/>
-    <br/><sub>Codeforces</sub>
+  <a href="https://www.facebook.com/bhuyianirtiza.siam">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-
-  <a href="mailto:johayerirtiza@gmail.com" title="Gmail">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" height="48" alt="Gmail"/>
-    <br/><sub>Gmail</sub>
+  <a href="https://codeforces.com/profile/Irtiza_14">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  </a>
+  <a href="mailto:johayerirtiza@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -58,42 +51,28 @@
 ### 👨‍💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=cpp" title="C++" alt="C++" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=cs" title="C Sharp" alt="C Sharp" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=php" title="PHP" alt="PHP" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" width="48" height="48"/>
+<img src="https://skillicons.dev/icons?i=java,python,cpp,cs,php,js,html,css"/>
 </p>
 
 ### 🌐 Frameworks & Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react" title="React.js" alt="React.js" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=nextjs" title="Next.js" alt="Next.js" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=nestjs" title="NestJS" alt="NestJS" width="48" height="48"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs"/>
 </p>
 
 ### 🗄️ Database & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=vscode" title="Visual Studio Code" alt="VS Code" width="48" height="48"/>
-  <img src="https://skillicons.dev/icons?i=figma" title="Figma" alt="Figma" width="48" height="48"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma"/>
 </p>
 
 ### 🤖 AI & Automation
 
 <p>
-  <img src="https://cdn.simpleicons.org/n8n/EA4B71" title="n8n Workflow Automation" alt="n8n" width="48" height="48"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" title="Claude AI" alt="Claude" height="32"/>
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" title="ChatGPT" alt="ChatGPT" height="32"/>
+<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-AI%20Assistant-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChatGPT-Generative%20AI-74AA9C?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Automation-Workflows-111111?style=for-the-badge&logo=robotframework&logoColor=white"/>
 </p>
 
 ---
@@ -121,15 +100,15 @@ A C# desktop application for managing restaurant food items, customer orders, an
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SIam-irtiza&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SIam-irtiza&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIam-irtiza&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIam-irtiza&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SIam-irtiza&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SIam-irtiza&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
