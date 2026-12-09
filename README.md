@@ -49,19 +49,34 @@
 ### 👨‍💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,cpp,cs,php,js,html,css"/>
+  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=cpp" title="C++" alt="C++" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=cs" title="C#" alt="C#" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=php" title="PHP" alt="PHP" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" width="48" height="48"/>
 </p>
 
 ### 🌐 Frameworks & Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs"/>
+  <img src="https://skillicons.dev/icons?i=react" title="React.js" alt="React.js" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" title="Next.js" alt="Next.js" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=nestjs" title="NestJS" alt="NestJS" width="48" height="48"/>
 </p>
 
 ### 🗄️ Database & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma"/>
+  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=vscode" title="Visual Studio Code" alt="VS Code" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=figma" title="Figma" alt="Figma" width="48" height="48"/>
 </p>
 
 ### 🤖 AI & Automation
